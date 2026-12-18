@@ -1,0 +1,67 @@
+ # types of operators 
+ # arithmetic operators  (+,-,*,/,%,**) 
+a = 12 
+b = 2
+print (a+b)
+print (a-b)
+print (a*b)
+print (a/b)
+print (a%b)
+print (a**b)    
+
+
+  # Relational operators ( ==,!=,<,>,>=,<=)
+a1=50
+b1 = 20 
+
+print (a1==b1)# False 
+ 
+print (a1!=b1)# True
+print (a1>b1) # True 
+print (a1<b1) # False 
+print (a1<=b1)# False
+print (a1>=b1)# True 
+
+# assinment operators  (=, +=,-=,*=,%=,/=,**=)
+num = 10
+num = num + 20 # 10+20 =30
+num += 20
+print ("num  ",num ) # 30num 
+num-= 10
+print ("num  ",num ) # 20
+num *= 2
+print ("num  ",num ) # 40
+num1 = 20
+num1 /= 5
+print (" num : ",num1) # 4.0
+num1 %=3
+print ("num : ",  num1) # 2
+num2 = 2 
+num2 **= 5
+print (" num : ", num2 ) # 32
+
+# Logicsl operators (and,not,or ) used in boolean value 
+#  1. not operator = opposit value deta hai , single operant ke upar kam karta hai 
+a = 10  
+b = 20
+print (not False)
+print (not True)
+print (not (a>b))
+print (not (a<b))
+# 2. and operator = double value ke upar kam larta hai , jab dono value true ho tabhi and operator True value daga otherwise False value dega 
+val1 = True 
+val2 = True
+print (" and operator :",val1 and val2 )
+val3 = 39
+val4 = 38
+print (" and operator",val3 and val4) 
+val5 =True 
+val6 =False
+print ("and operator",val5 and val6)
+# or operator = double value ke upar kam kaeta hai , jab done value me se koi bhi ek value  sach ho jay to wah True deta hai 
+val7 = True 
+val8 = False
+print ("or operator ",val7 or val8)  
+val9 = 50 
+val10 = 40
+print = ("or operator ",a==b or a<b)
